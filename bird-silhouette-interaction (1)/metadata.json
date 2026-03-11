@@ -1,0 +1,5 @@
+{
+  "name": "Bird Silhouette Interaction",
+  "description": "An interactive experience where cute birds land on your silhouette detected via camera.",
+  "requestFramePermissions": ["camera"]
+}
